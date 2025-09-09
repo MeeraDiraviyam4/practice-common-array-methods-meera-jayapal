@@ -12,3 +12,10 @@ let orders = [
 // Task 2: Log the number of drinks and number of pastries by using .length on each row.
 console.log("Number of Drinks:", orders[0].length);
 console.log("Number of Pastries:", orders[1].length);
+
+/* Task 3: Access Orders Using Bracket Notation
+Use bracket notation to log a specific drink and a specific pastry using hardcoded numbers.
+For example, you might want to log the first drink and last pastry. Do this for three combinations.*/
+console.log("First Drink:", orders[0][0]);
+console.log("Last Pastry:", orders[1][2]);
+console.log("Second Drink:", orders[0][1]);
