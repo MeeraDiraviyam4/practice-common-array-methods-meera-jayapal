@@ -8,3 +8,7 @@ let orders = [
     ["Croissant", "Muffin", "Bagel"]
 
 ];
+
+// Task 2: Log the number of drinks and number of pastries by using .length on each row.
+console.log("Number of Drinks:", orders[0].length);
+console.log("Number of Pastries:", orders[1].length);
