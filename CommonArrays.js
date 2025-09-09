@@ -19,3 +19,9 @@ For example, you might want to log the first drink and last pastry. Do this for 
 console.log("First Drink:", orders[0][0]);
 console.log("Last Pastry:", orders[1][2]);
 console.log("Second Drink:", orders[0][1]);
+
+// Task 4: Access Orders Dynamically with Variables
+let drinkIndex = 1;
+let pastryIndex = 2;
+console.log("Selected Drink:", orders[0][drinkIndex]);
+console.log("Selected Pastry:", orders[1][pastryIndex]);
