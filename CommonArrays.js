@@ -31,3 +31,14 @@ dynamically adjusts to the number of items using .length.*/
 for (let i = 0; i < orders[0].length; i++) {
   console.log("Drink order", i + 1,":", orders[0][i])
 }
+
+// Task 6: Add a New Order & Track Length
+orders[0].push("flat white");
+console.log("Updated number of drinks:", orders[0].length);
+
+//Declare two variables and use them with bracket notation to log the selected order dynamically.
+let selectedDrink = 3;
+let selectedPastry = 2;
+console.log("Dynamically selected Drink:", orders[0][selectedDrink]);
+console.log("Dynamically selected Pastry:", orders[1][selectedPastry]);
+
