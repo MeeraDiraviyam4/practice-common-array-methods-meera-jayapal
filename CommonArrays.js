@@ -25,3 +25,9 @@ let drinkIndex = 1;
 let pastryIndex = 2;
 console.log("Selected Drink:", orders[0][drinkIndex]);
 console.log("Selected Pastry:", orders[1][pastryIndex]);
+
+/* Task 5: Write a loop that logs all the items in the drink category, ensuring the loop
+dynamically adjusts to the number of items using .length.*/
+for (let i = 0; i < orders[0].length; i++) {
+  console.log("Drink order", i + 1,":", orders[0][i])
+}
